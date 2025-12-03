@@ -1,0 +1,7 @@
+{
+  "name": "Şifreli Karakter Dünyası",
+  "description": "Çocuklar için görsel ipuçları ile şifre çözme oyunu. Kendi karakterini yarat, konuşarak oyna!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
